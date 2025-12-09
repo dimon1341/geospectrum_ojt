@@ -1,0 +1,65 @@
+#container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+
+#box {
+    width: 40px;
+    height: 40px;
+    padding: 1px;
+}
+#clear_button {
+    width: 100px;
+    margin-top: 1px;
+    
+}
+button {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+input {
+    width: 157px;
+    height: 29px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+}
+
+#large_cont {
+    border: 3px solid;
+    width: 200px;
+    margin: auto;
+    margin-top: 60px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 15px;
+    background-color: cornsilk;
+}
+
+#last_container {
+    display: flex;
+    flex-direction: row;
+    width: 200px;
+    justify-content: center;
+
+}
+
+#back_button {
+    width: 58px;
+    margin-left: 6px;
+    margin-top: 1px;
+    padding-top: 5px;
+    margin-right: -4px;
+    margin-bottom: 3px;
+}
+

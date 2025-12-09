@@ -1,0 +1,45 @@
+<!DOCTYPE html> 
+    <head>
+        <link rel="stylesheet" href="stylebox_calculator.css">
+        <script src="script_calculator.js"></script>
+    </head>
+    <body>
+        <div id="large_cont"> 
+            <div id="container">
+                <input id="result">
+            </div>
+            <div id="last_container">
+                <button id="clear_button" onclick=clear_input()>CLEAR</button>
+                <button id="back_button" onclick=backspace_expr()><img src="backspace_img.png" width=50%></button>
+            </div>
+            <div id="container">
+                <div id="box"><button onclick=display(1)>1</button></div>
+                <div id="box"><button onclick=display(2)>2</button></div>
+                <div id="box"><button onclick=display(3)>3</button></div>
+                <div id="box"><button onclick="display('/')">÷</button></div>
+            </div>
+            
+            <div id="container">
+                <div id="box"><button onclick=display(4)>4</button></div>
+                <div id="box"><button onclick=display(5)>5</button></div>
+                <div id="box"><button onclick=display(6)>6</button></div>
+                <div id="box"><button onclick="display('*')">×</button></div>
+            </div>
+
+            <div id="container">
+                <div id="box"><button onclick=display(7)>7</button></div>
+                <div id="box"><button onclick=display(8)>8</button></div>
+                <div id="box"><button onclick=display(9)>9</button></div>
+                <div id="box"><button onclick="display('-')">-</button></div>
+            </div>
+            <div id="container">
+                <div id="box"><button onclick="display('.')">.</button></div>
+                <div id="box"><button onclick=display(0)>0</button></div>
+                <div id="box"><button onclick=eval_expr()>=</button></div>
+                <div id="box"><button onclick="display('+')">+</button></div>
+            </div> 
+
+        </div>
+    </body>
+    
+</html>
